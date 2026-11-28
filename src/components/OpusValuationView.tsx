@@ -324,7 +324,7 @@ function Bridge({ unit, ue, gcap, setGcap, unitRatio, comps, raw, shares, shareL
             <Fragment key={st.key}>
               {rowOf(st)}
               <div className="ov-br-row unitrow">
-                <span className="ov-br-name">כלכלת מגה‑וואט חדש: <b className="ltr">{(unitValue(unit.kind, unitInputs(unit, ue)).total).toFixed(1)}M$</b> נקי ל‑MW שנחתם
+                <span className="ov-br-name">כלכלת מגה‑וואט חדש: <b className="ltr">${(unitValue(unit.kind, unitInputs(unit, ue)).total).toFixed(1)}M</b> נקי ל‑MW שנחתם
                   {!all && <button type="button" className={`ov-assume-btn${on ? ' on' : ''}`} onClick={() => setAssume(on ? null : UNIT_KEY)}>{on ? 'הסתר' : 'הכנסה ל‑MW, מקדמה, קאפקס: ערוך'}</button>}
                 </span>
                 {unit.kind === 'lease' && opusCap != null && editable && (
